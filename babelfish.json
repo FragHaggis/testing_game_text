@@ -1,0 +1,8 @@
+{
+  "contract": 1,
+  "component": "game-strings-sandbox",
+  "sourceFile": "l10n/en.json",
+  "targetPattern": "l10n/*.json",
+  "locales": ["fr", "it", "de", "es"],
+  "tier": "auto"
+}
