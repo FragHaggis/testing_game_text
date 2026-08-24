@@ -1,10 +1,51 @@
 {
-"agent-a": {
-	"id": "agent-a",
-	"name": "Malik Okafor, 'The Listener'",
-	"trait": "'Hear Them Out' — Malik’s patience gets people talking. Cases requiring Negotiation or Occultism earn a 25% Reputation bonus when he’s assigned.",
-	"tagline": "'Dead does not mean unreasonable.'",
-	"case_solved_tagline": "'We came to an understanding. They usually do.'",
-	"flavor_text": "Malik Okafor has learned that most difficult cases, living or otherwise, get easier once everyone stops talking. Patient, perceptive, and almost impossible to rattle, he would rather understand what's haunting a room before deciding what to do about it."
-	},
+  "agent-a": {
+    "name": "Malik Okafor, 'The Listener'",
+    "trait": "'Hear Them Out' — Malik’s patience gets people talking. Cases requiring Negotiation or Occultism earn a 25% Reputation bonus when he’s assigned.",
+    "tagline": "'Dead doesn't mean unreasonable.'",
+    "case_solved_tagline": "'We came to an understanding. They usually do.'",
+    "flavor_text": "Malik Okafor has learned that most difficult cases, living or otherwise, get easier once everyone stops talking. Patient, perceptive, and almost impossible to rattle, he would rather understand what's haunting a room before deciding what to do about it."
+  },
+  "agent-b": {
+    "name": "Dr. Lena Velez, 'Shortcut'",
+    "trait": "'Six Steps Ahead' — Lena knows which corners can safely be cut, allowing her to complete cases 50% faster at the cost of 2 additional stamina.",
+    "tagline": "'I don't cut corners. I find better routes.'",
+    "case_solved_tagline": "'I solved it. You can catch up later.'",
+    "flavor_text": "Dr. Lena Velez has never met a ten-step procedure she couldn't finish in six. Brilliant but impatient, she insists that cutting corners is just knowing which ones aren't worth doing."
+  },
+  "agent-c": {
+    "name": "Cal Mercer, 'The Skeptic'",
+    "trait": "'Occam's Razor' — Ignore Cal's stamina limitations when assigned to a case with 0 Occultism stars.",
+    "tagline": "'There’s always a logical explanation. Occasionally, it’s ghosts.'",
+    "case_solved_tagline": "'Chalk this one up as solved. The weird stuff is mostly accounted for.'",
+    "flavor_text": "Cal Mercer spent years investigating supposedly supernatural incidents before joining Detectives United. Methodical and relentlessly skeptical, he’ll believe almost anything once he’s ruled out everything else."
+  },
+  "agent-d": {
+    "name": "Elf, 'The Good Boy'",
+    "trait": "'Boundless Energy' — Elf completes cases 25% faster, but consumes stamina 50% faster.",
+    "tagline": "'...Woof.'",
+    "case_solved_tagline": "'Woof!'",
+    "flavor_text": "Elf has spent years tracking suspects, detecting supernatural threats, and assisting the agency in the field. Small, fearless, and exceptionally well trained, he has never once questioned an assignment."
+  },
+  "agent-e": {
+    "name": "Priya Anand, 'The Rookie'",
+    "trait": "'By the Book' — Cases with no specialty requirement above 2 stars award 50% more Funds when Priya is assigned.",
+    "tagline": "'I don't need special treatment. I need a case.'",
+    "case_solved_tagline": "'Case resolved! Full report to follow.'",
+    "flavor_text": "The agency’s newest recruit has studied every procedure, memorized every protocol, and arrived prepared for absolutely everything. Priya considers inexperience a temporary condition and intends to correct it as quickly as possible."
+  },
+  "agent-f": {
+    "name": "Desmond Fennimore, 'The Specialist'",
+    "trait": "'Come Prepared' — Desmond uses 25% less stamina when assigned to a case requiring three or more different specialties.",
+    "tagline": "'Expect the unexpected. Pack accordingly.'",
+    "case_solved_tagline": "'Case closed. Didn't even need the emergency kit.'",
+    "flavor_text": "Desmond Fennimore learned early on that the toughest cases are usually the ones nobody prepared for. A seasoned field investigator with a tool for almost every situation, Desmond considers packing light an unnecessary risk."
+  },
+  "agent-g": {
+    "name": "Agent Darkbarb, 'The Familiar Face'",
+    "trait": "'Don't Ask' — Cases requiring Security earn 25% more Reputation when Darkbarb is assigned.",
+    "tagline": "'We've met.'",
+    "case_solved_tagline": "'Exactly as expected.'",
+    "flavor_text": "Little is known about Agent Darkbarb, including when he joined Detectives United or whether Darkbarb is even his actual name. His resemblance to renowned detective James Blackthorne has been noted. Darkbarb has declined to comment."
+  }
 }

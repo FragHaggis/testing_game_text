@@ -1,0 +1,74 @@
+{
+  "agent-a.name": {
+    "doNotTranslate": ["Malik Okafor"]
+  },
+  "agent-a.trait": {
+    "doNotTranslate": ["Malik"]
+  },
+  "agent-a.flavor_text": {
+    "doNotTranslate": ["Malik Okafor"]
+  },
+  "agent-b.name": {
+    "doNotTranslate": ["Dr. Lena Velez"]
+  },
+  "agent-b.trait": {
+    "doNotTranslate": ["Lena"]
+  },
+  "agent-b.flavor_text": {
+    "doNotTranslate": ["Dr. Lena Velez"]
+  },
+  "agent-c.name": {
+    "doNotTranslate": ["Cal Mercer"],
+    "context": "Cal is a methodical, dryly humorous skeptic who always checks ordinary explanations before accepting supernatural ones. He is never stubbornly dismissive of clear paranormal evidence. If the evidence points to a ghost, he accepts it and moves on. He focuses on physical evidence, inconsistencies, practical explanations, and ruling possibilities out one by one. His humor is understated and usually comes from calmly acknowledging how strange a case became after trying to explain it logically. He should sound competent, observant, and mildly sardonic rather than frightened, arrogant, or mocking."
+  },
+  "agent-c.trait": {
+    "doNotTranslate": ["Cal"],
+    "context": "Cal is a methodical, dryly humorous skeptic who always checks ordinary explanations before accepting supernatural ones. He is never stubbornly dismissive of clear paranormal evidence. If the evidence points to a ghost, he accepts it and moves on. He focuses on physical evidence, inconsistencies, practical explanations, and ruling possibilities out one by one. His humor is understated and usually comes from calmly acknowledging how strange a case became after trying to explain it logically. He should sound competent, observant, and mildly sardonic rather than frightened, arrogant, or mocking."
+  },
+  "agent-c.tagline": {
+    "context": "Cal is a methodical, dryly humorous skeptic who always checks ordinary explanations before accepting supernatural ones. He is never stubbornly dismissive of clear paranormal evidence. If the evidence points to a ghost, he accepts it and moves on. He focuses on physical evidence, inconsistencies, practical explanations, and ruling possibilities out one by one. His humor is understated and usually comes from calmly acknowledging how strange a case became after trying to explain it logically. He should sound competent, observant, and mildly sardonic rather than frightened, arrogant, or mocking."
+  },
+  "agent-c.case_solved_tagline": {
+    "context": "Cal is a methodical, dryly humorous skeptic who always checks ordinary explanations before accepting supernatural ones. He is never stubbornly dismissive of clear paranormal evidence. If the evidence points to a ghost, he accepts it and moves on. He focuses on physical evidence, inconsistencies, practical explanations, and ruling possibilities out one by one. His humor is understated and usually comes from calmly acknowledging how strange a case became after trying to explain it logically. He should sound competent, observant, and mildly sardonic rather than frightened, arrogant, or mocking."
+  },
+  "agent-c.flavor_text": {
+    "doNotTranslate": ["Cal Mercer", "Detectives United"],
+    "context": "Cal is a methodical, dryly humorous skeptic who always checks ordinary explanations before accepting supernatural ones. He is never stubbornly dismissive of clear paranormal evidence. If the evidence points to a ghost, he accepts it and moves on. He focuses on physical evidence, inconsistencies, practical explanations, and ruling possibilities out one by one. His humor is understated and usually comes from calmly acknowledging how strange a case became after trying to explain it logically. He should sound competent, observant, and mildly sardonic rather than frightened, arrogant, or mocking."
+  },
+  "agent-d.name": {
+    "doNotTranslate": ["Elf"]
+  },
+  "agent-d.trait": {
+    "doNotTranslate": ["Elf"]
+  },
+  "agent-d.flavor_text": {
+    "doNotTranslate": ["Elf"]
+  },
+  "agent-e.name": {
+    "doNotTranslate": ["Priya Anand"]
+  },
+  "agent-e.trait": {
+    "doNotTranslate": ["Priya"]
+  },
+  "agent-e.flavor_text": {
+    "doNotTranslate": ["Priya"]
+  },
+  "agent-f.name": {
+    "doNotTranslate": ["Desmond Fennimore"]
+  },
+  "agent-f.trait": {
+    "doNotTranslate": ["Desmond"]
+  },
+  "agent-f.flavor_text": {
+    "doNotTranslate": ["Desmond Fennimore", "Desmond"]
+  },
+  "agent-g.name": {
+    "doNotTranslate": ["Agent Darkbarb"]
+  },
+  "agent-g.trait": {
+    "doNotTranslate": ["Darkbarb"]
+  },
+  "agent-g.flavor_text": {
+    "doNotTranslate": ["Agent Darkbarb", "Darkbarb", "James Blackthorne", "Detectives United"]
+  }
+}
